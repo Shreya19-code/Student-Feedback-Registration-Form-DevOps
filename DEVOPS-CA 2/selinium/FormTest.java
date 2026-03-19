@@ -9,9 +9,6 @@ public class formtest {
 
     public static void main(String[] args) {
 
-        // 👉 IMPORTANT: Set path if needed
-        // System.setProperty("webdriver.chrome.driver", "C:\\chromedriver\\chromedriver.exe");
-
         WebDriver driver = new ChromeDriver();
 
         try {
